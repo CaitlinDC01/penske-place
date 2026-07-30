@@ -1,22 +1,12 @@
 # The Penske Place
 
-A warm, browser-based family command center created for the Penske family.
+A private, cloud-synced family and teaching command center.
 
-## Included
+## Cloud setup
 
-- Shared family calendar and individual family spaces
-- Separate Grade 7 Texas science teacher workspace
-- Activities, equipment, travel, meals, groceries, bills, goals, and reminders
-- Reusable grocery, packing, classroom, cleaning, and routine templates
-- Optional sample week and safe reset controls
-- Family Vault and Memory Lane
-- Device-local storage with JSON backup and restoration
+The app needs two server environment variables:
 
-## Run locally
+- `DATABASE_URL` — a PostgreSQL connection string
+- `SETUP_CODE` — the private invitation code Cassie uses once to create her account
 
-Open `index.html` in a modern browser. No installation or build step is required.
-
-## Data note
-
-Information is stored only in the current browser. This draft does not include accounts, cloud syncing, automatic notifications, or secure online document storage.
-
+Run `npm install`, then `npm run dev` for local development.
